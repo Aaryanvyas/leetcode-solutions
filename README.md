@@ -331,6 +331,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2409-count-days-spent-together](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
@@ -471,6 +472,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [0141-linked-list-cycle](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0349-intersection-of-two-arrays](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
