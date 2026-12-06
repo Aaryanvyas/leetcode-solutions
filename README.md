@@ -346,6 +346,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [0049-group-anagrams](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0217-contains-duplicate](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -619,6 +620,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | ------- |
 | [0022-generate-parentheses](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0119-pascals-triangle-ii](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 ## Data Stream
 |  |
 | ------- |
