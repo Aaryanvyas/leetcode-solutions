@@ -329,6 +329,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -621,6 +622,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [0022-generate-parentheses](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0119-pascals-triangle-ii](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Data Stream
 |  |
 | ------- |
@@ -633,6 +635,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Database
 |  |
