@@ -334,6 +334,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -481,6 +482,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [0349-intersection-of-two-arrays](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
