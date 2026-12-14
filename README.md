@@ -322,6 +322,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 | [0257-binary-tree-paths](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0856-score-of-parentheses](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -488,6 +489,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0202-happy-number) |
+| [0412-fizz-buzz](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -513,6 +515,7 @@ A personal, organized log of LeetCode solutions in C++ & SQL tracking progress t
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/Aaryanvyas/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
